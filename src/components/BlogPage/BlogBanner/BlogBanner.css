@@ -1,0 +1,98 @@
+.blogBanner {
+    background: url(../../../assets/images/blogPage-banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 60vh;
+    background-position: center center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.blogBanner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.blogBanner-container {
+    position: relative;
+    z-index: 3;
+}
+
+.blogBanner-container h1 {
+    font-size: 80px;
+    font-weight: 800;
+    color: #ffffff;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.blogBanner-container h1 span {
+    color: #fb549b;
+}
+
+.blogBanner-container p {
+    padding: 10px 0;
+    font-size: 18px;
+    color: #dbd8d8;
+    text-align: center;
+}
+
+.blogBanner-container p span {
+    color: #ffffff;
+}
+
+.blogBanner .button-container {
+    margin-top: 10px;
+    text-align: center;
+}
+
+@media screen and (max-width: 1200px) {
+    .blogBanner-container h1 {
+        font-size: 70px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .blogBanner-container h1 {
+        font-size: 50px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .blogBanner {
+        min-height: 60vh;
+    }
+}
+
+@media screen and (max-width: 710px) {
+    .blogBanner-container h1 {
+        font-size: 40px;
+    }
+}
+
+@media screen and (max-width: 530px) {
+    .blogBanner-container h1 {
+        font-size: 35px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .blogBanner-container h1 {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .blogBanner-container h1 {
+        font-size: 27px;
+    }
+}

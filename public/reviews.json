@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "client": "Johann Doe",
+    "subtitle": "Fitness Enthusiast",
+    "description": "Loves how the ladies' smartwatch helps track workouts, monitor heart rate, and stay on top of daily activity goals.",
+    "image": "https://i.ibb.co.com/99M3VqvP/pexels-dellon-thomas-2216607.jpg"
+  },
+  {
+    "id": 2,
+    "client": "Alice Smith",
+    "subtitle": "Tech-Savvy Professional",
+    "description": "Appreciates the sleek design and seamless notifications, keeping her connected while maintaining a stylish look.",
+    "image": "https://i.ibb.co.com/pBd4vV2x/test2-copyright-150x150.jpg"
+  },
+  {
+    "id": 3,
+    "client": "Alex Johnson",
+    "subtitle": "Lifestyle Blogger",
+    "description": "Highlights the smartwatch’s health tracking, sleep monitoring, and customizable watch faces as perfect for modern living.",
+    "image": "https://i.ibb.co.com/5WnTZtrV/pexels-christina-morillo-1181391.jpg"
+  }
+]

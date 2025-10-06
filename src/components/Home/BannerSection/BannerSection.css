@@ -1,0 +1,94 @@
+.banner {
+    background: url(../../../assets/images/HomeBanner-image.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    background-position: center center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.banner-container {
+    position: relative;
+    z-index: 3;
+}
+
+.banner-container h1 {
+    font-size: 80px;
+    font-weight: 800;
+    color: #ffffff;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.banner-container h1 span {
+    color: #fb549b;
+}
+
+.banner-container p {
+    padding: 10px 0;
+    font-size: 18px;
+    color: #f7f7f7;
+    text-align: center;
+}
+
+.banner .button-container {
+    margin-top: 10px;
+    text-align: center;
+}
+
+@media screen and (max-width: 1200px) {
+    .banner-container h1 {
+        font-size: 70px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .banner-container h1 {
+        font-size: 50px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .banner {
+        min-height: 88vh;
+    }
+}
+
+@media screen and (max-width: 710px) {
+    .banner-container h1 {
+        font-size: 40px;
+    }
+}
+
+@media screen and (max-width: 530px) {
+    .banner-container h1 {
+        font-size: 35px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .banner-container h1 {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .banner-container h1 {
+        font-size: 27px;
+    }
+}

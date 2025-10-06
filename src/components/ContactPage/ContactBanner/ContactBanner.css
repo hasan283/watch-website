@@ -1,0 +1,98 @@
+.contactBanner {
+    background: url(../../../assets/images/contactPage-banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 60vh;
+    background-position: center center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.contactBanner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.contactBanner-container {
+    position: relative;
+    z-index: 3;
+}
+
+.contactBanner-container h1 {
+    font-size: 80px;
+    font-weight: 800;
+    color: #ffffff;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.contactBanner-container h1 span {
+    color: #fb549b;
+}
+
+.contactBanner-container p {
+    padding: 10px 0;
+    font-size: 18px;
+    color: #dbd8d8;
+    text-align: center;
+}
+
+.contactBanner-container p span {
+    color: #ffffff;
+}
+
+.contactBanner .button-container {
+    margin-top: 10px;
+    text-align: center;
+}
+
+@media screen and (max-width: 1200px) {
+    .contactBanner-container h1 {
+        font-size: 70px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .contactBanner-container h1 {
+        font-size: 50px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .contactBanner {
+        min-height: 60vh;
+    }
+}
+
+@media screen and (max-width: 710px) {
+    .contactBanner-container h1 {
+        font-size: 40px;
+    }
+}
+
+@media screen and (max-width: 530px) {
+    .contactBanner-container h1 {
+        font-size: 35px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .contactBanner-container h1 {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .contactBanner-container h1 {
+        font-size: 27px;
+    }
+}

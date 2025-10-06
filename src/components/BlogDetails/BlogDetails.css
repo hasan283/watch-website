@@ -1,0 +1,82 @@
+.blog-details {
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    border-bottom: 1px solid #333;
+}
+
+.blog-details .post-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.blog-details .tag-name {
+    font-size: 17px;
+    text-transform: capitalize;
+    color: #11d111;
+}
+
+.blog-details .date {
+    font-size: 14px;
+    color: #d2c3c3;
+}
+
+.blog-details .name {
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.blog-details .description {
+    font-size: 17px;
+    color: #d2c3c3;
+    margin-top: 12px;
+}
+
+.blog-details .button-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.read-btn {
+    background: none;
+    color: #6169ff;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    /* space between text & arrow */
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.read-btn span {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.read-btn i {
+    transform: translateX(-8px);
+    opacity: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hover effect */
+.read-btn:hover span {
+    transform: translateX(-4px);
+}
+
+.read-btn:hover i {
+    transform: translateX(0);
+    opacity: 1;
+}

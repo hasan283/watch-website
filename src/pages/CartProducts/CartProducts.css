@@ -1,0 +1,12 @@
+.cart-section {
+    padding: 40px 0;
+    min-height: 80vh;
+}
+
+.cart-section .title {
+    font-size: 25px;
+    color: #000000;
+    padding-bottom: 20px;
+    text-transform: capitalize;
+    text-align: center;
+}

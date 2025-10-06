@@ -1,0 +1,161 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+p {
+  font-size: 17px;
+  color: #444444;
+  margin-bottom: 12px;
+}
+
+.myContainer {
+  width: 100%;
+  max-width: 1220px;
+  padding: 0 20px;
+  margin: auto;
+}
+
+.section {
+  padding: 40px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 35px;
+  color: #fb549b;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.main-title {
+  font-size: 25px;
+  color: #000000;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+
+.button-container .button-content {
+  font-size: 18px;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  color: #fff;
+  background: #fb549b;
+  padding: 20px 40px;
+  text-transform: capitalize;
+  transition: all 0.3s ease 0s;
+  border: none;
+  cursor: pointer;
+}
+
+.button-container .btn-icon {
+  font-size: 150%;
+  /* margin: 0 0 0 1.8em; */
+  display: inline-block;
+  position: relative;
+  font-style: normal;
+  font-weight: 300;
+  width: 20px;
+  height: 10px;
+  vertical-align: middle;
+  -webkit-transition: all 0.3s ease 0s;
+  -moz-transition: all 0.3s ease 0s;
+  -ms-transition: all 0.3s ease 0s;
+  -o-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+}
+
+.button-container .btn-icon::before {
+  color: #00111A;
+  display: block;
+  content: "\f0da";
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  font-size: 1.1em;
+  position: absolute;
+  right: 0;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -moz-transform: translateY(-50%);
+  transform: translateY(-50%);
+  -webkit-transition: all 0.3s ease 0s;
+  -moz-transition: all 0.3s ease 0s;
+  -ms-transition: all 0.3s ease 0s;
+  -o-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+}
+
+.button-container .btn-icon::after {
+  display: block;
+  content: "\f0da";
+  font-size: 1.04em;
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  position: absolute;
+  right: 0;
+  margin-top: -4px;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -moz-transform: translateY(-50%);
+  transform: translateY(-50%);
+  -webkit-transition: all 0.3s ease 0s;
+  -moz-transition: all 0.3s ease 0s;
+  -ms-transition: all 0.3s ease 0s;
+  -o-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+  color: #fff;
+}
+
+.button-container .button-content:hover {
+  background-color: #d01c65;
+  color: #ffffff;
+}
+
+.button-container .button-content:hover .btn-icon::before {
+  color: #ffffff;
+}
+
+.button-container .button-content:hover .btn-icon::after {
+  color: #fb549b;
+}
+
+@media screen and (max-width: 1200px) {
+  .button-container .button-content {
+    padding: 20px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .section-title {
+    font-size: 30px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .section-title {
+    font-size: 28px;
+  }
+
+  .button-container .button-content {
+    padding: 15px 10px;
+  }
+}

@@ -1,0 +1,200 @@
+/* Default navbar - fixed on all pages with banner */
+.navbar {
+    background: transparent;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    transition: background 0.3s ease, padding 0.3s ease;
+}
+
+.navbar.scrolledNavigation {
+    background: #000000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar.scrolledNavigation .navbar-container {
+    border-bottom: none;
+}
+
+.navbar-container {
+    width: 100%;
+    max-width: 1220px;
+    padding: 10px 20px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo img {
+    width: 120px;
+}
+
+.toggle-icon {
+    font-size: 22px;
+    color: #ffffff;
+    transition: all 0.3s ease-in-out;
+    display: none;
+}
+
+.toggle-icon .icon {
+    cursor: pointer;
+}
+
+.toggle-icon:hover {
+    color: #d01c65;
+}
+
+.navbar .navbar-links {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .navbar-links a {
+    font-size: 17px;
+    color: #ffffff;
+    padding: 0 10px;
+    transition: all 0.3s ease-in-out;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.navbar .navbar-links a.active {
+    color: #fb549b;
+}
+
+.navbar .navbar-links a:hover {
+    color: #fb549b;
+}
+
+.header-right {
+    display: flex;
+    gap: 20px;
+}
+
+.header-right.mobileShow {
+    display: none;
+}
+
+.icon-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+
+
+.icon-link:hover {
+    color: #fb549b;
+}
+
+.cart-icon {
+    position: relative;
+}
+
+.icon-link .icon {
+    font-size: 30px;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        position: sticky;
+        background: #000000;
+    }
+
+    .navbar-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .toggle-icon {
+        display: block;
+    }
+
+    .navbar .navbar-links {
+        flex-direction: column;
+        align-items: flex-start;
+        transition: all 0.4s ease-in-out;
+        position: absolute;
+        background: #000000;
+        padding: 20px;
+        width: 100%;
+    }
+
+    .navbar .navbar-links a {
+        padding: 8px;
+        display: block;
+    }
+
+    .navbar .navbar-links.openLinks {
+        left: 0;
+        top: 80px;
+    }
+
+    .navbar .navbar-links.closeLinks {
+        left: -100%;
+        top: 80px;
+    }
+
+    .mobileActionsHeader {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .header-right.desktopShow {
+        display: none;
+    }
+
+    .header-right.mobileShow {
+        display: flex;
+    }
+
+    .icon-link .icon {
+        font-size: 25px;
+    }
+
+    .cart-badge {
+        font-size: 10px;
+    }
+}
+
+/* 
+  NOTE: This style applies ONLY to the header on pages WITHOUT a banner.
+  The header will have a black background and sticky positioning, 
+  so it stays fixed at the top while scrolling.
+
+  withoutBannerHeader page-specific styles:
+  - Sticky header (banner absent)
+  - Black background
+  - Higher z-index to stay above other content
+*/
+.withoutBannerHeader {
+    background: #000000 !important;
+    position: sticky !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}

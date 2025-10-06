@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Tory Burch Kira Chevron Bag",
+    "tag": "quilted luxury",
+    "description": "Chic quilted leather crossbody with signature logo hardware and adjustable strap.",
+    "image": "https://i.ibb.co.com/twSVDrtX/handbag4.png",
+    "price": 428,
+    "currency": "USD",
+    "rating": 4.9,
+    "date": "2025-02-01"
+  },
+  {
+    "id": 2,
+    "name": "Amazfit GTS 4 Mini",
+    "tag": "compact & light",
+    "description": "Compact and stylish watch with good health tracking features and long battery life.",
+    "image": "https://i.ibb.co.com/wxGZfmJ/smart-watch7.png",
+    "price": 139,
+    "currency": "USD",
+    "rating": 4.3
+  },
+  {
+    "id": 3,
+    "name": "Ray-Ban Aviator Classic",
+    "tag": "iconic aviator",
+    "description": "Timeless metal aviator sunglasses with crystal lenses and thin wire frame.",
+    "image": "https://i.ibb.co.com/NdD75MTk/sunglass1.png",
+    "price": 163,
+    "currency": "USD",
+    "rating": 4.9,
+    "date": "2025-01-12"
+  }
+]
